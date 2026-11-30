@@ -1,0 +1,34 @@
+{
+  "font": "SimHei",
+  "png_dpi": 320,
+  "graph_cases": [
+    "holdout-33",
+    "holdout-32",
+    "holdout-31"
+  ],
+  "trace_examples": [
+    {
+      "seed": "42",
+      "shape_id": "holdout-33",
+      "policy": "sac"
+    },
+    {
+      "seed": "42",
+      "shape_id": "holdout-32",
+      "policy": "sac"
+    },
+    {
+      "seed": "123",
+      "shape_id": "holdout-19",
+      "policy": "sac_fallback"
+    }
+  ],
+  "training_window": 100,
+  "source_sha256": {
+    "results/training_metrics.csv": "b45cf5b0da61beeba68d86f478f7346c4db6e71970179cb3ff88ed26e66fb42c",
+    "results/formal_oblique/episode_2000/case_metrics.csv": "4fb43e3b626e1e2cfad5995c3b3aec1683aac299bed9381528e322243bad8440",
+    "results/formal_oblique/episode_2000/summary.csv": "f8f2f90093fb576e4c583c56abc7378fe1e15bc6b86fa085f54404ffe28c04b5",
+    "results/formal_oblique/episode_2000/paired_metrics.csv": "5e6d2ccef041a6832d26e5b9b3d22d75adf5e4fa275690ea4a9a22147780c60c",
+    "results/formal_oblique/episode_2000/provenance.json": "310c458f34a44dc41c4d2a93eee7f1af2d872840253293f70633f0687039d4e9"
+  }
+}

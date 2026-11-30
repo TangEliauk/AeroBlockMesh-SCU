@@ -1,0 +1,40 @@
+{
+  "dataset": {
+    "grid_size": 10,
+    "train_seed": 42,
+    "validation_seed": 123,
+    "test_seed": 4099,
+    "train_count": 37,
+    "validation_count": 12,
+    "test_count_per_complexity": 10,
+    "reflex_bounds": {"simple": [1, 2], "medium": [3, 4], "complex": [5, 8]},
+    "maximum_attempts_per_split": 10000
+  },
+  "training": {
+    "seeds": [42, 123, 2026],
+    "smoke_episodes": 100,
+    "formal_episodes": 2000,
+    "extension_episodes": 5000,
+    "obs_dim": 9,
+    "action_angles": [0, 90, 45, 135],
+    "lr_actor": 0.0003,
+    "lr_critic": 0.0003,
+    "lr_value": 0.0003,
+    "gamma": 0.99,
+    "tau": 0.005,
+    "alpha": 0.2,
+    "batch_size": 32,
+    "replay_buffer_size": 50000,
+    "max_steps": 50,
+    "max_consecutive_failures": 3,
+    "eval_interval": 50,
+    "checkpoint_interval": 200,
+    "updates_per_episode": 1,
+    "actor_output_activation": "paper_relu"
+  },
+  "evaluation": {
+    "relative_geometry_tolerance": 1e-8,
+    "rule": "first_valid_in_model_mesh_index_then_configured_angle_order",
+    "best_checkpoint": "maximum_mean_validation_reward_then_earliest"
+  }
+}

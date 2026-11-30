@@ -4,6 +4,8 @@
 
 本仓库按照 SmartCFD-Mesh 的模块结构组织，保留 GitHub 仓库名称 `AeroBlockMesh-SCU`，Python 包名为 `smartcfd`。
 
+[前期预研](前期预研/README.md) 收录 DiPrete 二维斜切实验的报告、图件、数据和复现代码。
+
 ## 当前实验 FusionSAC
 
 FusionSAC 用带合法动作掩码的离散 SAC 选择切割、共享边插点和 STOP，自动生成翼型分块拓扑。通过验证的终图用于生成 1,536 和 5,120 单元两档 TFI 网格。仓库内提供正式评估、封存权重和从训练到 SU2 的完整复现流程。
