@@ -1,0 +1,84 @@
+{
+  "training_data": {
+    "train": "c34710bd6a8316b3bec55ad1551662e7ba49bbe3283624d8946e1b62c5df0dba",
+    "validation": "b57e46d5caecbb7053d8b93c72272c974142fcab6ea47b84982a1862a09c8984",
+    "test": "e686c77f2fe34bf07f30ba3775b8823d949ea32184752329c4179709f6b8865d",
+    "typical": "475bbc5f523c9d103b271171263a679b34071bc01e3be3e75f3d5a4f07efe904"
+  },
+  "checkpoints": {
+    "42": {
+      "seed": 42,
+      "device": "cuda",
+      "action_angles": [
+        0.0,
+        90.0,
+        45.0,
+        135.0
+      ],
+      "config_sha256": "30d0fd835959f0976ec56fe4182a0a9418649c3fbfc9bc39cf19e65b99e29cf9",
+      "test_sha256": {
+        "holdout": "d188608c8ea3564712688dc3661cc20b41f0f2a563851f0f08d913dccf53ed9c"
+      },
+      "checkpoint_sha256": "e3abf9776138692f4c3ce836972cb7a362955f162d80d0e8820c6ee50f040e27",
+      "checkpoint": "checkpoints\\seed_42\\episode_2000.pt",
+      "selected_episode": 2000,
+      "fixed_final_episode": true,
+      "episodes": 2000,
+      "best_episode": 1150,
+      "best_reward": 57.03911080045946,
+      "best_validation_success": 0.4583333333333333,
+      "final_validation_success": 0.5833333333333334,
+      "elapsed_seconds": 6274.841219600014
+    },
+    "123": {
+      "seed": 123,
+      "device": "cuda",
+      "action_angles": [
+        0.0,
+        90.0,
+        45.0,
+        135.0
+      ],
+      "config_sha256": "30d0fd835959f0976ec56fe4182a0a9418649c3fbfc9bc39cf19e65b99e29cf9",
+      "test_sha256": {
+        "holdout": "d188608c8ea3564712688dc3661cc20b41f0f2a563851f0f08d913dccf53ed9c"
+      },
+      "checkpoint_sha256": "78fdafc043d34d8d0b98ed6931024e1cd184163836413d6f611f4a63f13c3a88",
+      "checkpoint": "checkpoints\\seed_123\\episode_2000.pt",
+      "selected_episode": 2000,
+      "fixed_final_episode": true,
+      "episodes": 2000,
+      "best_episode": 1050,
+      "best_reward": -33.20451550833653,
+      "best_validation_success": 0.5416666666666666,
+      "final_validation_success": 0.5416666666666666,
+      "elapsed_seconds": 6258.229872899989
+    },
+    "2026": {
+      "seed": 2026,
+      "device": "cuda",
+      "action_angles": [
+        0.0,
+        90.0,
+        45.0,
+        135.0
+      ],
+      "config_sha256": "30d0fd835959f0976ec56fe4182a0a9418649c3fbfc9bc39cf19e65b99e29cf9",
+      "test_sha256": {
+        "holdout": "d188608c8ea3564712688dc3661cc20b41f0f2a563851f0f08d913dccf53ed9c"
+      },
+      "checkpoint_sha256": "d801f22f366945d7997affdba1907086dc61e7591ca0666c47ea0d8731345abb",
+      "checkpoint": "checkpoints\\seed_2026\\episode_2000.pt",
+      "selected_episode": 2000,
+      "fixed_final_episode": true,
+      "episodes": 2000,
+      "best_episode": 1800,
+      "best_reward": 57.72012201554957,
+      "best_validation_success": 0.375,
+      "final_validation_success": 0.5,
+      "elapsed_seconds": 6461.051938599994
+    }
+  },
+  "records": 360,
+  "paired_records": 180
+}

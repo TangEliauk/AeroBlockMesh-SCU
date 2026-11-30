@@ -1,0 +1,650 @@
+{
+  "shape": {
+    "id": "test-53",
+    "split": "test",
+    "name": null,
+    "seed": 4099,
+    "complexity": "medium",
+    "vertex_count": 12,
+    "reflex_count": 4,
+    "area": 67.5,
+    "perimeter": 40.305086527633215,
+    "coordinates": [
+      [
+        0.0,
+        5.25
+      ],
+      [
+        5.25,
+        0.0
+      ],
+      [
+        8.25,
+        3.0
+      ],
+      [
+        6.0,
+        5.25
+      ],
+      [
+        9.75,
+        9.0
+      ],
+      [
+        6.0,
+        12.75
+      ],
+      [
+        5.25,
+        12.0
+      ],
+      [
+        3.75,
+        13.5
+      ],
+      [
+        2.25,
+        12.0
+      ],
+      [
+        3.75,
+        10.5
+      ],
+      [
+        0.0,
+        6.75
+      ],
+      [
+        0.75,
+        6.0
+      ]
+    ],
+    "geometry_signature": "0253bd35bb4c72e10dcb12d49da5398cd7e212dbe249b073afc0e0b34f52c674",
+    "family_id": "test-23",
+    "rotation_degrees": 45
+  },
+  "metrics": {
+    "shape_id": "test-53",
+    "complexity": "medium",
+    "method": "SAC + Fallback",
+    "random_seed": 42,
+    "total_reward": 23.42670329642684,
+    "number_of_blocks": 5,
+    "number_of_quadrilateral_blocks": 5,
+    "number_of_failed_blocks": 0,
+    "number_of_remaining_blocks": 0,
+    "quad_ratio": 1.0,
+    "success": 1,
+    "total_steps": 4,
+    "invalid_actions": 0,
+    "invalid_action_rate": 0.0,
+    "fallback_count": 0,
+    "average_aspect_ratio": 1.26,
+    "maximum_aspect_ratio": 1.8,
+    "area_conservation_error": 0.0,
+    "overlap_area_ratio": 0.0,
+    "partition_valid": 1,
+    "inference_time_seconds": 0.28540600000997074,
+    "termination_reason": "completed",
+    "executed_invalid_actions": 0
+  },
+  "events": [
+    {
+      "step": 1,
+      "active_coordinates": [
+        [
+          0.0,
+          5.25
+        ],
+        [
+          5.25,
+          0.0
+        ],
+        [
+          8.25,
+          3.0
+        ],
+        [
+          6.0,
+          5.25
+        ],
+        [
+          9.75,
+          9.0
+        ],
+        [
+          6.0,
+          12.75
+        ],
+        [
+          5.25,
+          12.0
+        ],
+        [
+          3.75,
+          13.5
+        ],
+        [
+          2.25,
+          12.0
+        ],
+        [
+          3.75,
+          10.5
+        ],
+        [
+          0.0,
+          6.75
+        ],
+        [
+          0.75,
+          6.0
+        ]
+      ],
+      "proposed_vertex": [
+        0.75,
+        6.0
+      ],
+      "proposed_direction": 0,
+      "proposed_angle_degrees": 0.0,
+      "original_invalid": false,
+      "executed_vertex": [
+        0.75,
+        6.0
+      ],
+      "executed_direction": 0,
+      "executed_angle_degrees": 0.0,
+      "executed_invalid": false,
+      "fallback": false,
+      "reward": -1.0,
+      "result": "cut",
+      "new_parts": [
+        {
+          "status": "intermediate",
+          "coordinates": [
+            [
+              0.0,
+              5.25
+            ],
+            [
+              5.25,
+              0.0
+            ],
+            [
+              8.25,
+              3.0
+            ],
+            [
+              6.0,
+              5.25
+            ],
+            [
+              6.75,
+              6.0
+            ],
+            [
+              0.75,
+              6.0
+            ]
+          ],
+          "aspect_ratio": 1.375,
+          "area": 27.0
+        },
+        {
+          "status": "intermediate",
+          "coordinates": [
+            [
+              0.0,
+              6.75
+            ],
+            [
+              0.75,
+              6.0
+            ],
+            [
+              6.75,
+              6.0
+            ],
+            [
+              9.75,
+              9.0
+            ],
+            [
+              6.0,
+              12.75
+            ],
+            [
+              5.25,
+              12.0
+            ],
+            [
+              3.75,
+              13.5
+            ],
+            [
+              2.25,
+              12.0
+            ],
+            [
+              3.75,
+              10.5
+            ]
+          ],
+          "aspect_ratio": 1.3,
+          "area": 40.5
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "active_coordinates": [
+        [
+          0.0,
+          5.25
+        ],
+        [
+          5.25,
+          0.0
+        ],
+        [
+          8.25,
+          3.0
+        ],
+        [
+          6.0,
+          5.25
+        ],
+        [
+          6.75,
+          6.0
+        ],
+        [
+          0.75,
+          6.0
+        ]
+      ],
+      "proposed_vertex": [
+        6.0,
+        5.25
+      ],
+      "proposed_direction": 2,
+      "proposed_angle_degrees": 45.0,
+      "original_invalid": false,
+      "executed_vertex": [
+        6.0,
+        5.25
+      ],
+      "executed_direction": 2,
+      "executed_angle_degrees": 45.0,
+      "executed_invalid": false,
+      "fallback": false,
+      "reward": 11.42670329642684,
+      "result": "cut",
+      "new_parts": [
+        {
+          "status": "quadrilateral",
+          "coordinates": [
+            [
+              0.0,
+              5.25
+            ],
+            [
+              3.0,
+              2.25
+            ],
+            [
+              6.75,
+              6.0
+            ],
+            [
+              0.75,
+              6.0
+            ]
+          ],
+          "aspect_ratio": 1.8,
+          "area": 13.5
+        },
+        {
+          "status": "quadrilateral",
+          "coordinates": [
+            [
+              3.0,
+              2.25
+            ],
+            [
+              5.25,
+              0.0
+            ],
+            [
+              8.25,
+              3.0
+            ],
+            [
+              6.0,
+              5.25
+            ]
+          ],
+          "aspect_ratio": 1.0,
+          "area": 13.5
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "active_coordinates": [
+        [
+          0.0,
+          6.75
+        ],
+        [
+          0.75,
+          6.0
+        ],
+        [
+          6.75,
+          6.0
+        ],
+        [
+          9.75,
+          9.0
+        ],
+        [
+          6.0,
+          12.75
+        ],
+        [
+          5.25,
+          12.0
+        ],
+        [
+          3.75,
+          13.5
+        ],
+        [
+          2.25,
+          12.0
+        ],
+        [
+          3.75,
+          10.5
+        ]
+      ],
+      "proposed_vertex": [
+        5.25,
+        12.0
+      ],
+      "proposed_direction": 2,
+      "proposed_angle_degrees": 45.0,
+      "original_invalid": false,
+      "executed_vertex": [
+        5.25,
+        12.0
+      ],
+      "executed_direction": 2,
+      "executed_angle_degrees": 45.0,
+      "executed_invalid": false,
+      "fallback": false,
+      "reward": 4.0,
+      "result": "cut",
+      "new_parts": [
+        {
+          "status": "intermediate",
+          "coordinates": [
+            [
+              0.0,
+              6.75
+            ],
+            [
+              0.75,
+              6.0
+            ],
+            [
+              6.75,
+              6.0
+            ],
+            [
+              9.75,
+              9.0
+            ],
+            [
+              6.0,
+              12.75
+            ]
+          ],
+          "aspect_ratio": 1.4444444444444444,
+          "area": 36.0
+        },
+        {
+          "status": "quadrilateral",
+          "coordinates": [
+            [
+              2.25,
+              12.0
+            ],
+            [
+              3.75,
+              10.5
+            ],
+            [
+              5.25,
+              12.0
+            ],
+            [
+              3.75,
+              13.5
+            ]
+          ],
+          "aspect_ratio": 1.0,
+          "area": 4.5
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "active_coordinates": [
+        [
+          0.0,
+          6.75
+        ],
+        [
+          0.75,
+          6.0
+        ],
+        [
+          6.75,
+          6.0
+        ],
+        [
+          9.75,
+          9.0
+        ],
+        [
+          6.0,
+          12.75
+        ]
+      ],
+      "proposed_vertex": [
+        0.75,
+        6.0
+      ],
+      "proposed_direction": 2,
+      "proposed_angle_degrees": 45.0,
+      "original_invalid": false,
+      "executed_vertex": [
+        0.75,
+        6.0
+      ],
+      "executed_direction": 2,
+      "executed_angle_degrees": 45.0,
+      "executed_invalid": false,
+      "fallback": false,
+      "reward": 9.0,
+      "result": "completed",
+      "new_parts": [
+        {
+          "status": "quadrilateral",
+          "coordinates": [
+            [
+              0.0,
+              6.75
+            ],
+            [
+              0.75,
+              6.0
+            ],
+            [
+              6.75,
+              12.0
+            ],
+            [
+              6.0,
+              12.75
+            ]
+          ],
+          "aspect_ratio": 1.0,
+          "area": 9.0
+        },
+        {
+          "status": "quadrilateral",
+          "coordinates": [
+            [
+              0.75,
+              6.0
+            ],
+            [
+              6.75,
+              6.0
+            ],
+            [
+              9.75,
+              9.0
+            ],
+            [
+              6.75,
+              12.0
+            ]
+          ],
+          "aspect_ratio": 1.5,
+          "area": 27.0
+        }
+      ]
+    }
+  ],
+  "final_blocks": [
+    {
+      "status": "quadrilateral",
+      "coordinates": [
+        [
+          0.0,
+          5.25
+        ],
+        [
+          3.0,
+          2.25
+        ],
+        [
+          6.75,
+          6.0
+        ],
+        [
+          0.75,
+          6.0
+        ]
+      ],
+      "aspect_ratio": 1.8,
+      "area": 13.5
+    },
+    {
+      "status": "quadrilateral",
+      "coordinates": [
+        [
+          3.0,
+          2.25
+        ],
+        [
+          5.25,
+          0.0
+        ],
+        [
+          8.25,
+          3.0
+        ],
+        [
+          6.0,
+          5.25
+        ]
+      ],
+      "aspect_ratio": 1.0,
+      "area": 13.5
+    },
+    {
+      "status": "quadrilateral",
+      "coordinates": [
+        [
+          2.25,
+          12.0
+        ],
+        [
+          3.75,
+          10.5
+        ],
+        [
+          5.25,
+          12.0
+        ],
+        [
+          3.75,
+          13.5
+        ]
+      ],
+      "aspect_ratio": 1.0,
+      "area": 4.5
+    },
+    {
+      "status": "quadrilateral",
+      "coordinates": [
+        [
+          0.0,
+          6.75
+        ],
+        [
+          0.75,
+          6.0
+        ],
+        [
+          6.75,
+          12.0
+        ],
+        [
+          6.0,
+          12.75
+        ]
+      ],
+      "aspect_ratio": 1.0,
+      "area": 9.0
+    },
+    {
+      "status": "quadrilateral",
+      "coordinates": [
+        [
+          0.75,
+          6.0
+        ],
+        [
+          6.75,
+          6.0
+        ],
+        [
+          9.75,
+          9.0
+        ],
+        [
+          6.75,
+          12.0
+        ]
+      ],
+      "aspect_ratio": 1.5,
+      "area": 27.0
+    }
+  ]
+}
