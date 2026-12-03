@@ -1,0 +1,6899 @@
+{
+  "dataset": {
+    "path": "DiPrete2023_Oblique/datasets/holdout/shapes.json",
+    "sha256": "d188608c8ea3564712688dc3661cc20b41f0f2a563851f0f08d913dccf53ed9c"
+  },
+  "checkpoint_episode": 2000,
+  "fallback": false,
+  "primary_seed": 42,
+  "selection": "先按几何选取四例：最少顶点的简单基础构型、对应斜置构型、分别具有最多凹角的中等及复杂基础构型。同数按构型号排序。如四例尚未涵盖成功、失败或 Ours 有效斜切，从主种子及其余种子按构型号补齐。",
+  "evolution_selection": "优先首个有效斜切，其次首个有效横纵切分，绘制该步切分后状态。",
+  "remaining_missing_outcomes": [],
+  "no_effective_oblique_example": false,
+  "cases": [
+    {
+      "shape": {
+        "id": "holdout-03",
+        "split": "holdout",
+        "name": null,
+        "seed": 20261130,
+        "complexity": "simple",
+        "vertex_count": 6,
+        "reflex_count": 1,
+        "area": 17.0,
+        "perimeter": 18.0,
+        "coordinates": [
+          [
+            3.0,
+            3.0
+          ],
+          [
+            8.0,
+            3.0
+          ],
+          [
+            8.0,
+            6.0
+          ],
+          [
+            5.0,
+            6.0
+          ],
+          [
+            5.0,
+            7.0
+          ],
+          [
+            3.0,
+            7.0
+          ]
+        ],
+        "geometry_signature": "67ba0475464c94809c1b46de0d918e7a6d65a4f62454054b25953d0871682520",
+        "family_id": "holdout-03",
+        "rotation_degrees": 0
+      },
+      "seed": 42,
+      "label": "基础直边几何",
+      "Baseline": {
+        "metrics": {
+          "split": "holdout",
+          "family_id": "holdout-03",
+          "rotation_degrees": 0,
+          "shape_id": "holdout-03",
+          "complexity": "simple",
+          "method": "SAC",
+          "random_seed": 42,
+          "total_reward": 11.336569884152711,
+          "number_of_blocks": 2,
+          "number_of_quadrilateral_blocks": 2,
+          "number_of_failed_blocks": 0,
+          "number_of_remaining_blocks": 0,
+          "quad_ratio": 1.0,
+          "success": 1,
+          "total_steps": 1,
+          "invalid_actions": 0,
+          "invalid_action_rate": 0.0,
+          "fallback_count": 0,
+          "average_aspect_ratio": 1.5,
+          "maximum_aspect_ratio": 2.0,
+          "area_conservation_error": 0.0,
+          "overlap_area_ratio": 0.0,
+          "partition_valid": 1,
+          "inference_time_seconds": 0.039079299982404336,
+          "termination_reason": "completed",
+          "executed_invalid_actions": 0,
+          "valid_diagonal_events": 0,
+          "valid_policy_diagonal_events": 0,
+          "valid_rule_diagonal_events": 0,
+          "policy_diagonal_proposals": 0,
+          "valid_policy_diagonal_runs": 0,
+          "valid_rule_diagonal_runs": 0,
+          "valid_diagonal_runs": 0,
+          "success_with_diagonal": 0,
+          "success_with_policy_diagonal": 0,
+          "fallback_used": 0,
+          "arm": "Baseline",
+          "coverage_pass": 1,
+          "overlap_pass": 1,
+          "valid_cuts": 1
+        },
+        "final_blocks": [
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                3.0,
+                3.0
+              ],
+              [
+                5.0,
+                3.0
+              ],
+              [
+                5.0,
+                7.0
+              ],
+              [
+                3.0,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 8.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                5.0,
+                3.0
+              ],
+              [
+                8.0,
+                3.0
+              ],
+              [
+                8.0,
+                6.0
+              ],
+              [
+                5.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 9.0
+          }
+        ],
+        "source": {
+          "path": "experiments/preliminary_validation/results/heldout/Baseline/seed_42/history/holdout-03.json",
+          "sha256": "b3e47b45732cbbe1a038f71a7454e9b47fa769f5c20ff1f84df31b701582dd77"
+        },
+        "provenance": {
+          "path": "experiments/preliminary_validation/results/heldout/Baseline/seed_42/provenance.json",
+          "sha256": "cd55beba571feecb0cc9c977031675d3534660f294910c4ce2aae47db3143e5d"
+        },
+        "cuts": [
+          {
+            "step": 1,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  5.0,
+                  3.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ]
+              ]
+            ]
+          }
+        ],
+        "evolution": {
+          "blocks": [
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  3.0,
+                  3.0
+                ],
+                [
+                  5.0,
+                  3.0
+                ],
+                [
+                  5.0,
+                  7.0
+                ],
+                [
+                  3.0,
+                  7.0
+                ]
+              ],
+              "aspect_ratio": 2.0,
+              "area": 8.0
+            },
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  5.0,
+                  3.0
+                ],
+                [
+                  8.0,
+                  3.0
+                ],
+                [
+                  8.0,
+                  6.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 9.0
+            }
+          ],
+          "step": 1,
+          "angle": 90.0,
+          "visible_cuts": [
+            {
+              "step": 1,
+              "angle": 90.0,
+              "segments": [
+                [
+                  [
+                    5.0,
+                    3.0
+                  ],
+                  [
+                    5.0,
+                    6.0
+                  ]
+                ]
+              ]
+            }
+          ],
+          "parent": [
+            [
+              3.0,
+              3.0
+            ],
+            [
+              8.0,
+              3.0
+            ],
+            [
+              8.0,
+              6.0
+            ],
+            [
+              5.0,
+              6.0
+            ],
+            [
+              5.0,
+              7.0
+            ],
+            [
+              3.0,
+              7.0
+            ]
+          ],
+          "new_parts": [
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  3.0,
+                  3.0
+                ],
+                [
+                  5.0,
+                  3.0
+                ],
+                [
+                  5.0,
+                  7.0
+                ],
+                [
+                  3.0,
+                  7.0
+                ]
+              ],
+              "aspect_ratio": 2.0,
+              "area": 8.0
+            },
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  5.0,
+                  3.0
+                ],
+                [
+                  8.0,
+                  3.0
+                ],
+                [
+                  8.0,
+                  6.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 9.0
+            }
+          ],
+          "vertex": [
+            5.0,
+            6.0
+          ]
+        }
+      },
+      "Ours": {
+        "metrics": {
+          "split": "holdout",
+          "family_id": "holdout-03",
+          "rotation_degrees": 0,
+          "shape_id": "holdout-03",
+          "complexity": "simple",
+          "method": "SAC",
+          "random_seed": 42,
+          "total_reward": 13.5,
+          "number_of_blocks": 3,
+          "number_of_quadrilateral_blocks": 3,
+          "number_of_failed_blocks": 0,
+          "number_of_remaining_blocks": 0,
+          "quad_ratio": 1.0,
+          "success": 1,
+          "total_steps": 2,
+          "invalid_actions": 0,
+          "invalid_action_rate": 0.0,
+          "fallback_count": 0,
+          "average_aspect_ratio": 1.3333333333333333,
+          "maximum_aspect_ratio": 1.5,
+          "area_conservation_error": 0.0,
+          "overlap_area_ratio": 0.0,
+          "partition_valid": 1,
+          "inference_time_seconds": 0.13828579999972135,
+          "termination_reason": "completed",
+          "executed_invalid_actions": 0,
+          "valid_diagonal_events": 1,
+          "valid_policy_diagonal_events": 1,
+          "valid_rule_diagonal_events": 0,
+          "policy_diagonal_proposals": 1,
+          "valid_policy_diagonal_runs": 1,
+          "valid_rule_diagonal_runs": 0,
+          "valid_diagonal_runs": 1,
+          "success_with_diagonal": 1,
+          "success_with_policy_diagonal": 1,
+          "fallback_used": 0,
+          "arm": "Ours",
+          "coverage_pass": 1,
+          "overlap_pass": 1,
+          "valid_cuts": 2
+        },
+        "final_blocks": [
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                3.0,
+                4.0
+              ],
+              [
+                5.0,
+                6.0
+              ],
+              [
+                5.0,
+                7.0
+              ],
+              [
+                3.0,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 1.5,
+            "area": 4.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                3.0,
+                3.0
+              ],
+              [
+                5.0,
+                3.0
+              ],
+              [
+                5.0,
+                6.0
+              ],
+              [
+                3.0,
+                4.0
+              ]
+            ],
+            "aspect_ratio": 1.5,
+            "area": 4.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                5.0,
+                3.0
+              ],
+              [
+                8.0,
+                3.0
+              ],
+              [
+                8.0,
+                6.0
+              ],
+              [
+                5.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 9.0
+          }
+        ],
+        "source": {
+          "path": "experiments/preliminary_validation/results/heldout/Ours/seed_42/history/holdout-03.json",
+          "sha256": "08c984334c8df1a30992e95c8acdbe57868854d4b2211d6b6ce0f2646f0f6bb5"
+        },
+        "provenance": {
+          "path": "experiments/preliminary_validation/results/heldout/Ours/seed_42/provenance.json",
+          "sha256": "391b2949fabdfe4cca13eacbba1ac45bb6e85acda1683b07151b05f0e19a78ef"
+        },
+        "cuts": [
+          {
+            "step": 1,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  3.0,
+                  4.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 2,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  5.0,
+                  3.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ]
+              ]
+            ]
+          }
+        ],
+        "evolution": {
+          "blocks": [
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  3.0,
+                  3.0
+                ],
+                [
+                  8.0,
+                  3.0
+                ],
+                [
+                  8.0,
+                  6.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ],
+                [
+                  3.0,
+                  4.0
+                ]
+              ],
+              "aspect_ratio": 1.6666666666666667,
+              "area": 13.0
+            },
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  3.0,
+                  4.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ],
+                [
+                  5.0,
+                  7.0
+                ],
+                [
+                  3.0,
+                  7.0
+                ]
+              ],
+              "aspect_ratio": 1.5,
+              "area": 4.0
+            }
+          ],
+          "step": 1,
+          "angle": 45.0,
+          "visible_cuts": [
+            {
+              "step": 1,
+              "angle": 45.0,
+              "segments": [
+                [
+                  [
+                    3.0,
+                    4.0
+                  ],
+                  [
+                    5.0,
+                    6.0
+                  ]
+                ]
+              ]
+            }
+          ],
+          "parent": [
+            [
+              3.0,
+              3.0
+            ],
+            [
+              8.0,
+              3.0
+            ],
+            [
+              8.0,
+              6.0
+            ],
+            [
+              5.0,
+              6.0
+            ],
+            [
+              5.0,
+              7.0
+            ],
+            [
+              3.0,
+              7.0
+            ]
+          ],
+          "new_parts": [
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  3.0,
+                  3.0
+                ],
+                [
+                  8.0,
+                  3.0
+                ],
+                [
+                  8.0,
+                  6.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ],
+                [
+                  3.0,
+                  4.0
+                ]
+              ],
+              "aspect_ratio": 1.6666666666666667,
+              "area": 13.0
+            },
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  3.0,
+                  4.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ],
+                [
+                  5.0,
+                  7.0
+                ],
+                [
+                  3.0,
+                  7.0
+                ]
+              ],
+              "aspect_ratio": 1.5,
+              "area": 4.0
+            }
+          ],
+          "vertex": [
+            5.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "shape": {
+        "id": "holdout-33",
+        "split": "holdout",
+        "name": null,
+        "seed": 20261130,
+        "complexity": "simple",
+        "vertex_count": 6,
+        "reflex_count": 1,
+        "area": 19.125,
+        "perimeter": 19.091883092036785,
+        "coordinates": [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            3.0,
+            0.0
+          ],
+          [
+            6.75,
+            3.75
+          ],
+          [
+            4.5,
+            6.0
+          ],
+          [
+            2.25,
+            3.75
+          ],
+          [
+            1.5,
+            4.5
+          ]
+        ],
+        "geometry_signature": "5fab38049806ca39cb2b9f6f1499f0ea272da5456267c268ca7ba781f250df4b",
+        "family_id": "holdout-03",
+        "rotation_degrees": 45
+      },
+      "seed": 42,
+      "label": "同族 45°斜置几何",
+      "Baseline": {
+        "metrics": {
+          "split": "holdout",
+          "family_id": "holdout-03",
+          "rotation_degrees": 45,
+          "shape_id": "holdout-33",
+          "complexity": "simple",
+          "method": "SAC",
+          "random_seed": 42,
+          "total_reward": 13.0,
+          "number_of_blocks": 3,
+          "number_of_quadrilateral_blocks": 3,
+          "number_of_failed_blocks": 0,
+          "number_of_remaining_blocks": 0,
+          "quad_ratio": 1.0,
+          "success": 1,
+          "total_steps": 2,
+          "invalid_actions": 0,
+          "invalid_action_rate": 0.0,
+          "fallback_count": 0,
+          "average_aspect_ratio": 3.088888888888889,
+          "maximum_aspect_ratio": 6.0,
+          "area_conservation_error": 0.0,
+          "overlap_area_ratio": 0.0,
+          "partition_valid": 1,
+          "inference_time_seconds": 0.0775627999973949,
+          "termination_reason": "completed",
+          "executed_invalid_actions": 0,
+          "valid_diagonal_events": 0,
+          "valid_policy_diagonal_events": 0,
+          "valid_rule_diagonal_events": 0,
+          "policy_diagonal_proposals": 0,
+          "valid_policy_diagonal_runs": 0,
+          "valid_rule_diagonal_runs": 0,
+          "valid_diagonal_runs": 0,
+          "success_with_diagonal": 0,
+          "success_with_policy_diagonal": 0,
+          "fallback_used": 0,
+          "arm": "Baseline",
+          "coverage_pass": 1,
+          "overlap_pass": 1,
+          "valid_cuts": 2
+        },
+        "final_blocks": [
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                0.0,
+                3.0
+              ],
+              [
+                2.25,
+                0.75
+              ],
+              [
+                2.25,
+                3.75
+              ],
+              [
+                1.5,
+                4.5
+              ]
+            ],
+            "aspect_ratio": 1.6666666666666667,
+            "area": 4.5
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                2.25,
+                0.75
+              ],
+              [
+                3.0,
+                0.0
+              ],
+              [
+                3.0,
+                4.5
+              ],
+              [
+                2.25,
+                3.75
+              ]
+            ],
+            "aspect_ratio": 6.0,
+            "area": 2.8125
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                3.0,
+                0.0
+              ],
+              [
+                6.75,
+                3.75
+              ],
+              [
+                4.5,
+                6.0
+              ],
+              [
+                3.0,
+                4.5
+              ]
+            ],
+            "aspect_ratio": 1.6,
+            "area": 11.8125
+          }
+        ],
+        "source": {
+          "path": "experiments/preliminary_validation/results/heldout/Baseline/seed_42/history/holdout-33.json",
+          "sha256": "17f5df7a7d81e80ebe2cb982b53779f2575f182bbca938746c8a35f422b0bbca"
+        },
+        "provenance": {
+          "path": "experiments/preliminary_validation/results/heldout/Baseline/seed_42/provenance.json",
+          "sha256": "cd55beba571feecb0cc9c977031675d3534660f294910c4ce2aae47db3143e5d"
+        },
+        "cuts": [
+          {
+            "step": 1,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  2.25,
+                  0.75
+                ],
+                [
+                  2.25,
+                  3.75
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 2,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  3.0,
+                  0.0
+                ],
+                [
+                  3.0,
+                  4.5
+                ]
+              ]
+            ]
+          }
+        ],
+        "evolution": {
+          "blocks": [
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  0.0,
+                  3.0
+                ],
+                [
+                  2.25,
+                  0.75
+                ],
+                [
+                  2.25,
+                  3.75
+                ],
+                [
+                  1.5,
+                  4.5
+                ]
+              ],
+              "aspect_ratio": 1.6666666666666667,
+              "area": 4.5
+            },
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  2.25,
+                  0.75
+                ],
+                [
+                  3.0,
+                  0.0
+                ],
+                [
+                  6.75,
+                  3.75
+                ],
+                [
+                  4.5,
+                  6.0
+                ],
+                [
+                  2.25,
+                  3.75
+                ]
+              ],
+              "aspect_ratio": 1.3333333333333333,
+              "area": 14.625
+            }
+          ],
+          "step": 1,
+          "angle": 90.0,
+          "visible_cuts": [
+            {
+              "step": 1,
+              "angle": 90.0,
+              "segments": [
+                [
+                  [
+                    2.25,
+                    0.75
+                  ],
+                  [
+                    2.25,
+                    3.75
+                  ]
+                ]
+              ]
+            }
+          ],
+          "parent": [
+            [
+              0.0,
+              3.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              6.75,
+              3.75
+            ],
+            [
+              4.5,
+              6.0
+            ],
+            [
+              2.25,
+              3.75
+            ],
+            [
+              1.5,
+              4.5
+            ]
+          ],
+          "new_parts": [
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  0.0,
+                  3.0
+                ],
+                [
+                  2.25,
+                  0.75
+                ],
+                [
+                  2.25,
+                  3.75
+                ],
+                [
+                  1.5,
+                  4.5
+                ]
+              ],
+              "aspect_ratio": 1.6666666666666667,
+              "area": 4.5
+            },
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  2.25,
+                  0.75
+                ],
+                [
+                  3.0,
+                  0.0
+                ],
+                [
+                  6.75,
+                  3.75
+                ],
+                [
+                  4.5,
+                  6.0
+                ],
+                [
+                  2.25,
+                  3.75
+                ]
+              ],
+              "aspect_ratio": 1.3333333333333333,
+              "area": 14.625
+            }
+          ],
+          "vertex": [
+            2.25,
+            3.75
+          ]
+        }
+      },
+      "Ours": {
+        "metrics": {
+          "split": "holdout",
+          "family_id": "holdout-03",
+          "rotation_degrees": 45,
+          "shape_id": "holdout-33",
+          "complexity": "simple",
+          "method": "SAC",
+          "random_seed": 42,
+          "total_reward": 9.0,
+          "number_of_blocks": 2,
+          "number_of_quadrilateral_blocks": 2,
+          "number_of_failed_blocks": 0,
+          "number_of_remaining_blocks": 0,
+          "quad_ratio": 1.0,
+          "success": 1,
+          "total_steps": 1,
+          "invalid_actions": 0,
+          "invalid_action_rate": 0.0,
+          "fallback_count": 0,
+          "average_aspect_ratio": 1.0,
+          "maximum_aspect_ratio": 1.0,
+          "area_conservation_error": 0.0,
+          "overlap_area_ratio": 0.0,
+          "partition_valid": 1,
+          "inference_time_seconds": 0.067550299980212,
+          "termination_reason": "completed",
+          "executed_invalid_actions": 0,
+          "valid_diagonal_events": 1,
+          "valid_policy_diagonal_events": 1,
+          "valid_rule_diagonal_events": 0,
+          "policy_diagonal_proposals": 1,
+          "valid_policy_diagonal_runs": 1,
+          "valid_rule_diagonal_runs": 0,
+          "valid_diagonal_runs": 1,
+          "success_with_diagonal": 1,
+          "success_with_policy_diagonal": 1,
+          "fallback_used": 0,
+          "arm": "Ours",
+          "coverage_pass": 1,
+          "overlap_pass": 1,
+          "valid_cuts": 1
+        },
+        "final_blocks": [
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                0.0,
+                3.0
+              ],
+              [
+                0.75,
+                2.25
+              ],
+              [
+                2.25,
+                3.75
+              ],
+              [
+                1.5,
+                4.5
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 2.25
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                0.75,
+                2.25
+              ],
+              [
+                3.0,
+                0.0
+              ],
+              [
+                6.75,
+                3.75
+              ],
+              [
+                4.5,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 16.875
+          }
+        ],
+        "source": {
+          "path": "experiments/preliminary_validation/results/heldout/Ours/seed_42/history/holdout-33.json",
+          "sha256": "a8f0845807e48abfa7ed2f1a949878f5659669cb8827a6af99bb5696982c590a"
+        },
+        "provenance": {
+          "path": "experiments/preliminary_validation/results/heldout/Ours/seed_42/provenance.json",
+          "sha256": "391b2949fabdfe4cca13eacbba1ac45bb6e85acda1683b07151b05f0e19a78ef"
+        },
+        "cuts": [
+          {
+            "step": 1,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.75,
+                  2.25
+                ],
+                [
+                  2.25,
+                  3.75
+                ]
+              ]
+            ]
+          }
+        ],
+        "evolution": {
+          "blocks": [
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  0.0,
+                  3.0
+                ],
+                [
+                  0.75,
+                  2.25
+                ],
+                [
+                  2.25,
+                  3.75
+                ],
+                [
+                  1.5,
+                  4.5
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 2.25
+            },
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  0.75,
+                  2.25
+                ],
+                [
+                  3.0,
+                  0.0
+                ],
+                [
+                  6.75,
+                  3.75
+                ],
+                [
+                  4.5,
+                  6.0
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 16.875
+            }
+          ],
+          "step": 1,
+          "angle": 45.0,
+          "visible_cuts": [
+            {
+              "step": 1,
+              "angle": 45.0,
+              "segments": [
+                [
+                  [
+                    0.75,
+                    2.25
+                  ],
+                  [
+                    2.25,
+                    3.75
+                  ]
+                ]
+              ]
+            }
+          ],
+          "parent": [
+            [
+              0.0,
+              3.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              6.75,
+              3.75
+            ],
+            [
+              4.5,
+              6.0
+            ],
+            [
+              2.25,
+              3.75
+            ],
+            [
+              1.5,
+              4.5
+            ]
+          ],
+          "new_parts": [
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  0.0,
+                  3.0
+                ],
+                [
+                  0.75,
+                  2.25
+                ],
+                [
+                  2.25,
+                  3.75
+                ],
+                [
+                  1.5,
+                  4.5
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 2.25
+            },
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  0.75,
+                  2.25
+                ],
+                [
+                  3.0,
+                  0.0
+                ],
+                [
+                  6.75,
+                  3.75
+                ],
+                [
+                  4.5,
+                  6.0
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 16.875
+            }
+          ],
+          "vertex": [
+            2.25,
+            3.75
+          ]
+        }
+      }
+    },
+    {
+      "shape": {
+        "id": "holdout-04",
+        "split": "holdout",
+        "name": null,
+        "seed": 20261130,
+        "complexity": "medium",
+        "vertex_count": 12,
+        "reflex_count": 4,
+        "area": 81.0,
+        "perimeter": 40.0,
+        "coordinates": [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            8.0,
+            0.0
+          ],
+          [
+            8.0,
+            2.0
+          ],
+          [
+            10.0,
+            2.0
+          ],
+          [
+            10.0,
+            8.0
+          ],
+          [
+            7.0,
+            8.0
+          ],
+          [
+            7.0,
+            10.0
+          ],
+          [
+            2.0,
+            10.0
+          ],
+          [
+            2.0,
+            7.0
+          ],
+          [
+            0.0,
+            7.0
+          ]
+        ],
+        "geometry_signature": "7bc2b83d7972a14e5bff0723897738b9738570ac7f4e1ec0eedaa2c053004b2b",
+        "family_id": "holdout-04",
+        "rotation_degrees": 0
+      },
+      "seed": 42,
+      "label": "中等凹多边形",
+      "Baseline": {
+        "metrics": {
+          "split": "holdout",
+          "family_id": "holdout-04",
+          "rotation_degrees": 0,
+          "shape_id": "holdout-04",
+          "complexity": "medium",
+          "method": "SAC",
+          "random_seed": 42,
+          "total_reward": 21.0,
+          "number_of_blocks": 5,
+          "number_of_quadrilateral_blocks": 5,
+          "number_of_failed_blocks": 0,
+          "number_of_remaining_blocks": 0,
+          "quad_ratio": 1.0,
+          "success": 1,
+          "total_steps": 4,
+          "invalid_actions": 0,
+          "invalid_action_rate": 0.0,
+          "fallback_count": 0,
+          "average_aspect_ratio": 4.8,
+          "maximum_aspect_ratio": 8.0,
+          "area_conservation_error": 0.0,
+          "overlap_area_ratio": 0.0,
+          "partition_valid": 1,
+          "inference_time_seconds": 0.16974290000507608,
+          "termination_reason": "completed",
+          "executed_invalid_actions": 0,
+          "valid_diagonal_events": 0,
+          "valid_policy_diagonal_events": 0,
+          "valid_rule_diagonal_events": 0,
+          "policy_diagonal_proposals": 0,
+          "valid_policy_diagonal_runs": 0,
+          "valid_rule_diagonal_runs": 0,
+          "valid_diagonal_runs": 0,
+          "success_with_diagonal": 0,
+          "success_with_policy_diagonal": 0,
+          "fallback_used": 0,
+          "arm": "Baseline",
+          "coverage_pass": 1,
+          "overlap_pass": 1,
+          "valid_cuts": 4
+        },
+        "final_blocks": [
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                8.0,
+                2.0
+              ],
+              [
+                10.0,
+                2.0
+              ],
+              [
+                10.0,
+                8.0
+              ],
+              [
+                8.0,
+                8.0
+              ]
+            ],
+            "aspect_ratio": 3.0,
+            "area": 12.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                0.0,
+                3.0
+              ],
+              [
+                1.0,
+                3.0
+              ],
+              [
+                1.0,
+                7.0
+              ],
+              [
+                0.0,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 4.0,
+            "area": 4.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0
+              ],
+              [
+                2.0,
+                7.0
+              ],
+              [
+                1.0,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 7.0,
+            "area": 7.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                2.0,
+                0.0
+              ],
+              [
+                7.0,
+                0.0
+              ],
+              [
+                7.0,
+                10.0
+              ],
+              [
+                2.0,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 50.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                7.0,
+                0.0
+              ],
+              [
+                8.0,
+                0.0
+              ],
+              [
+                8.0,
+                8.0
+              ],
+              [
+                7.0,
+                8.0
+              ]
+            ],
+            "aspect_ratio": 8.0,
+            "area": 8.0
+          }
+        ],
+        "source": {
+          "path": "experiments/preliminary_validation/results/heldout/Baseline/seed_42/history/holdout-04.json",
+          "sha256": "a97b06d20ce1a659a7178d2a14cd62b23efa50ac867e8feef21224bc36d465b3"
+        },
+        "provenance": {
+          "path": "experiments/preliminary_validation/results/heldout/Baseline/seed_42/provenance.json",
+          "sha256": "cd55beba571feecb0cc9c977031675d3534660f294910c4ce2aae47db3143e5d"
+        },
+        "cuts": [
+          {
+            "step": 1,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  8.0,
+                  8.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 2,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  3.0
+                ],
+                [
+                  1.0,
+                  7.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 3,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  2.0,
+                  0.0
+                ],
+                [
+                  2.0,
+                  7.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 4,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  7.0,
+                  0.0
+                ],
+                [
+                  7.0,
+                  8.0
+                ]
+              ]
+            ]
+          }
+        ],
+        "evolution": {
+          "blocks": [
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  0.0,
+                  3.0
+                ],
+                [
+                  1.0,
+                  3.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  8.0
+                ],
+                [
+                  7.0,
+                  8.0
+                ],
+                [
+                  7.0,
+                  10.0
+                ],
+                [
+                  2.0,
+                  10.0
+                ],
+                [
+                  2.0,
+                  7.0
+                ],
+                [
+                  0.0,
+                  7.0
+                ]
+              ],
+              "aspect_ratio": 1.25,
+              "area": 69.0
+            },
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  8.0
+                ],
+                [
+                  8.0,
+                  8.0
+                ]
+              ],
+              "aspect_ratio": 3.0,
+              "area": 12.0
+            }
+          ],
+          "step": 1,
+          "angle": 90.0,
+          "visible_cuts": [
+            {
+              "step": 1,
+              "angle": 90.0,
+              "segments": [
+                [
+                  [
+                    8.0,
+                    2.0
+                  ],
+                  [
+                    8.0,
+                    8.0
+                  ]
+                ]
+              ]
+            }
+          ],
+          "parent": [
+            [
+              0.0,
+              3.0
+            ],
+            [
+              1.0,
+              3.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              8.0,
+              0.0
+            ],
+            [
+              8.0,
+              2.0
+            ],
+            [
+              10.0,
+              2.0
+            ],
+            [
+              10.0,
+              8.0
+            ],
+            [
+              7.0,
+              8.0
+            ],
+            [
+              7.0,
+              10.0
+            ],
+            [
+              2.0,
+              10.0
+            ],
+            [
+              2.0,
+              7.0
+            ],
+            [
+              0.0,
+              7.0
+            ]
+          ],
+          "new_parts": [
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  0.0,
+                  3.0
+                ],
+                [
+                  1.0,
+                  3.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  8.0
+                ],
+                [
+                  7.0,
+                  8.0
+                ],
+                [
+                  7.0,
+                  10.0
+                ],
+                [
+                  2.0,
+                  10.0
+                ],
+                [
+                  2.0,
+                  7.0
+                ],
+                [
+                  0.0,
+                  7.0
+                ]
+              ],
+              "aspect_ratio": 1.25,
+              "area": 69.0
+            },
+            {
+              "status": "quadrilateral",
+              "coordinates": [
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  8.0
+                ],
+                [
+                  8.0,
+                  8.0
+                ]
+              ],
+              "aspect_ratio": 3.0,
+              "area": 12.0
+            }
+          ],
+          "vertex": [
+            8.0,
+            2.0
+          ]
+        }
+      },
+      "Ours": {
+        "metrics": {
+          "split": "holdout",
+          "family_id": "holdout-04",
+          "rotation_degrees": 0,
+          "shape_id": "holdout-04",
+          "complexity": "medium",
+          "method": "SAC",
+          "random_seed": 42,
+          "total_reward": 76.30089496654212,
+          "number_of_blocks": 53,
+          "number_of_quadrilateral_blocks": 5,
+          "number_of_failed_blocks": 0,
+          "number_of_remaining_blocks": 48,
+          "quad_ratio": 0.09433962264150944,
+          "success": 0,
+          "total_steps": 50,
+          "invalid_actions": 0,
+          "invalid_action_rate": 0.0,
+          "fallback_count": 0,
+          "average_aspect_ratio": 1.371069182389937,
+          "maximum_aspect_ratio": 3.5,
+          "area_conservation_error": 0.0,
+          "overlap_area_ratio": 0.0,
+          "partition_valid": 1,
+          "inference_time_seconds": 3.7864538000139873,
+          "termination_reason": "max_steps_reached",
+          "executed_invalid_actions": 0,
+          "valid_diagonal_events": 22,
+          "valid_policy_diagonal_events": 22,
+          "valid_rule_diagonal_events": 0,
+          "policy_diagonal_proposals": 22,
+          "valid_policy_diagonal_runs": 1,
+          "valid_rule_diagonal_runs": 0,
+          "valid_diagonal_runs": 1,
+          "success_with_diagonal": 0,
+          "success_with_policy_diagonal": 0,
+          "fallback_used": 0,
+          "arm": "Ours",
+          "coverage_pass": 1,
+          "overlap_pass": 1,
+          "valid_cuts": 50
+        },
+        "final_blocks": [
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                4.0,
+                9.0
+              ],
+              [
+                7.0,
+                9.0
+              ],
+              [
+                7.0,
+                10.0
+              ],
+              [
+                5.0,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 3.0,
+            "area": 2.5
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                1.0,
+                2.0
+              ],
+              [
+                7.0,
+                8.0
+              ],
+              [
+                7.0,
+                9.0
+              ],
+              [
+                1.0,
+                3.0
+              ]
+            ],
+            "aspect_ratio": 1.1666666666666667,
+            "area": 6.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                0.0,
+                3.0
+              ],
+              [
+                1.0,
+                3.0
+              ],
+              [
+                1.0,
+                6.0
+              ],
+              [
+                0.0,
+                5.0
+              ]
+            ],
+            "aspect_ratio": 3.0,
+            "area": 2.5
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                1.0,
+                3.0
+              ],
+              [
+                7.0,
+                9.0
+              ],
+              [
+                4.0,
+                9.0
+              ],
+              [
+                1.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 13.5
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                6.0,
+                0.0
+              ],
+              [
+                8.0,
+                2.0
+              ],
+              [
+                1.0,
+                2.0
+              ]
+            ],
+            "aspect_ratio": 3.5,
+            "area": 12.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.0,
+                8.5
+              ],
+              [
+                2.75,
+                9.25
+              ],
+              [
+                2.0,
+                9.25
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.28125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.0,
+                9.25
+              ],
+              [
+                2.75,
+                9.25
+              ],
+              [
+                2.0,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.28125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.0,
+                10.0
+              ],
+              [
+                2.75,
+                9.25
+              ],
+              [
+                2.75,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.28125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.75,
+                9.25
+              ],
+              [
+                3.5,
+                10.0
+              ],
+              [
+                2.75,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.28125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.75,
+                9.25
+              ],
+              [
+                3.5,
+                8.5
+              ],
+              [
+                3.5,
+                9.25
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.28125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.75,
+                9.25
+              ],
+              [
+                3.5,
+                9.25
+              ],
+              [
+                3.5,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.28125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                3.5,
+                8.5
+              ],
+              [
+                4.25,
+                9.25
+              ],
+              [
+                3.5,
+                9.25
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.28125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                3.5,
+                9.25
+              ],
+              [
+                4.25,
+                9.25
+              ],
+              [
+                3.5,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.28125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                3.5,
+                10.0
+              ],
+              [
+                4.25,
+                9.25
+              ],
+              [
+                4.25,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.28125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                4.25,
+                9.25
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                4.25,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.28125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                0.5,
+                5.5
+              ],
+              [
+                0.0,
+                5.5
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                5.5
+              ],
+              [
+                0.5,
+                5.5
+              ],
+              [
+                0.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                0.5,
+                5.5
+              ],
+              [
+                0.5,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                5.5
+              ],
+              [
+                1.0,
+                6.0
+              ],
+              [
+                0.5,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                0.5,
+                6.0
+              ],
+              [
+                0.5,
+                6.5
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                6.0
+              ],
+              [
+                1.0,
+                6.0
+              ],
+              [
+                0.5,
+                6.5
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                0.5,
+                6.5
+              ],
+              [
+                0.0,
+                6.5
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                6.5
+              ],
+              [
+                0.5,
+                6.5
+              ],
+              [
+                0.0,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                0.5,
+                6.5
+              ],
+              [
+                0.5,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                6.5
+              ],
+              [
+                1.0,
+                7.0
+              ],
+              [
+                0.5,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                6.5
+              ],
+              [
+                1.0,
+                6.0
+              ],
+              [
+                1.0,
+                6.5
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                6.5
+              ],
+              [
+                1.0,
+                6.5
+              ],
+              [
+                1.0,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.0,
+                6.0
+              ],
+              [
+                1.5,
+                6.5
+              ],
+              [
+                1.0,
+                6.5
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.0,
+                6.5
+              ],
+              [
+                1.5,
+                6.5
+              ],
+              [
+                1.0,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.0,
+                7.0
+              ],
+              [
+                1.5,
+                6.5
+              ],
+              [
+                1.5,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.5,
+                6.5
+              ],
+              [
+                2.0,
+                7.0
+              ],
+              [
+                1.5,
+                7.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.125
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.0,
+                2.0
+              ],
+              [
+                7.0,
+                2.0
+              ],
+              [
+                7.0,
+                8.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 18.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                7.0,
+                2.0
+              ],
+              [
+                8.0,
+                2.0
+              ],
+              [
+                10.0,
+                4.0
+              ],
+              [
+                10.0,
+                8.0
+              ],
+              [
+                7.0,
+                8.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 16.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                6.0,
+                0.0
+              ],
+              [
+                7.0,
+                0.0
+              ],
+              [
+                7.0,
+                1.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.5
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                7.0,
+                0.0
+              ],
+              [
+                8.0,
+                0.0
+              ],
+              [
+                7.0,
+                1.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.5
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                7.0,
+                1.0
+              ],
+              [
+                8.0,
+                0.0
+              ],
+              [
+                8.0,
+                1.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.5
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                7.0,
+                1.0
+              ],
+              [
+                8.0,
+                1.0
+              ],
+              [
+                8.0,
+                2.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.5
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                8.0,
+                2.0
+              ],
+              [
+                9.0,
+                2.0
+              ],
+              [
+                9.0,
+                3.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.5
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                9.0,
+                2.0
+              ],
+              [
+                10.0,
+                2.0
+              ],
+              [
+                9.0,
+                3.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.5
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                9.0,
+                3.0
+              ],
+              [
+                10.0,
+                2.0
+              ],
+              [
+                10.0,
+                3.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.5
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                9.0,
+                3.0
+              ],
+              [
+                10.0,
+                3.0
+              ],
+              [
+                10.0,
+                4.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.5
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.0,
+                7.0
+              ],
+              [
+                2.375,
+                7.375
+              ],
+              [
+                2.0,
+                7.75
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.0,
+                7.75
+              ],
+              [
+                2.375,
+                7.375
+              ],
+              [
+                2.75,
+                7.75
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.0,
+                7.75
+              ],
+              [
+                2.75,
+                7.75
+              ],
+              [
+                2.375,
+                8.125
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.0,
+                7.75
+              ],
+              [
+                2.375,
+                8.125
+              ],
+              [
+                2.0,
+                8.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.0,
+                8.5
+              ],
+              [
+                2.375,
+                8.125
+              ],
+              [
+                2.75,
+                8.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.375,
+                8.125
+              ],
+              [
+                2.75,
+                7.75
+              ],
+              [
+                2.75,
+                8.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.75,
+                7.75
+              ],
+              [
+                3.125,
+                8.125
+              ],
+              [
+                2.75,
+                8.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.75,
+                8.5
+              ],
+              [
+                3.125,
+                8.125
+              ],
+              [
+                3.5,
+                8.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.0,
+                8.5
+              ],
+              [
+                2.75,
+                8.5
+              ],
+              [
+                2.375,
+                8.875
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.375,
+                8.875
+              ],
+              [
+                2.75,
+                8.5
+              ],
+              [
+                2.75,
+                9.25
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.75,
+                8.5
+              ],
+              [
+                3.5,
+                8.5
+              ],
+              [
+                3.125,
+                8.875
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                2.75,
+                8.5
+              ],
+              [
+                3.125,
+                8.875
+              ],
+              [
+                2.75,
+                9.25
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.140625
+          }
+        ],
+        "source": {
+          "path": "experiments/preliminary_validation/results/heldout/Ours/seed_42/history/holdout-04.json",
+          "sha256": "b810c10796a0e95743f22d966faf1d389cf06bada45480415ecd49ecfd0aa8ae"
+        },
+        "provenance": {
+          "path": "experiments/preliminary_validation/results/heldout/Ours/seed_42/provenance.json",
+          "sha256": "391b2949fabdfe4cca13eacbba1ac45bb6e85acda1683b07151b05f0e19a78ef"
+        },
+        "cuts": [
+          {
+            "step": 1,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  5.0
+                ],
+                [
+                  5.0,
+                  10.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 2,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  3.0
+                ],
+                [
+                  7.0,
+                  9.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 3,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  3.5,
+                  8.5
+                ],
+                [
+                  2.0,
+                  10.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 4,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  6.0
+                ],
+                [
+                  0.0,
+                  7.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 5,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  4.0,
+                  9.0
+                ],
+                [
+                  7.0,
+                  9.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 6,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  2.0
+                ],
+                [
+                  7.0,
+                  8.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 7,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  2.0,
+                  8.5
+                ],
+                [
+                  3.5,
+                  8.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 8,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  3.5,
+                  8.5
+                ],
+                [
+                  3.5,
+                  10.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 9,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  6.0
+                ],
+                [
+                  1.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 10,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  6.0
+                ],
+                [
+                  1.0,
+                  7.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 11,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  3.0
+                ],
+                [
+                  1.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 12,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  6.0,
+                  0.0
+                ],
+                [
+                  10.0,
+                  4.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 13,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  2.75,
+                  7.75
+                ],
+                [
+                  2.0,
+                  8.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 14,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  2.0,
+                  8.5
+                ],
+                [
+                  2.75,
+                  9.25
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 15,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  2.75,
+                  9.25
+                ],
+                [
+                  3.5,
+                  10.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 16,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  4.25,
+                  9.25
+                ],
+                [
+                  3.5,
+                  10.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 17,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  5.5
+                ],
+                [
+                  0.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 18,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  6.0
+                ],
+                [
+                  0.5,
+                  6.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 19,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  6.5
+                ],
+                [
+                  1.0,
+                  7.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 20,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  1.5,
+                  6.5
+                ],
+                [
+                  1.0,
+                  7.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 21,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  2.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 22,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  7.0,
+                  1.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 23,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  10.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 24,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  2.0,
+                  7.75
+                ],
+                [
+                  2.75,
+                  7.75
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 25,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  2.75,
+                  7.75
+                ],
+                [
+                  2.75,
+                  8.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 26,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  2.75,
+                  8.5
+                ],
+                [
+                  2.75,
+                  9.25
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 27,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  2.0,
+                  9.25
+                ],
+                [
+                  2.75,
+                  9.25
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 28,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  2.75,
+                  9.25
+                ],
+                [
+                  2.75,
+                  10.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 29,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  2.75,
+                  9.25
+                ],
+                [
+                  3.5,
+                  9.25
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 30,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  3.5,
+                  9.25
+                ],
+                [
+                  4.25,
+                  9.25
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 31,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  4.25,
+                  9.25
+                ],
+                [
+                  4.25,
+                  10.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 32,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  5.5
+                ],
+                [
+                  0.5,
+                  5.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 33,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  5.5
+                ],
+                [
+                  0.5,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 34,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  6.0
+                ],
+                [
+                  0.5,
+                  6.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 35,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  6.5
+                ],
+                [
+                  0.5,
+                  6.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 36,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  6.5
+                ],
+                [
+                  0.5,
+                  7.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 37,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  6.5
+                ],
+                [
+                  1.0,
+                  6.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 38,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  6.5
+                ],
+                [
+                  1.5,
+                  6.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 39,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  1.5,
+                  6.5
+                ],
+                [
+                  1.5,
+                  7.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 40,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  7.0,
+                  2.0
+                ],
+                [
+                  7.0,
+                  8.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 41,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  7.0,
+                  0.0
+                ],
+                [
+                  7.0,
+                  1.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 42,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  7.0,
+                  1.0
+                ],
+                [
+                  8.0,
+                  1.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 43,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  9.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  3.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 44,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  9.0,
+                  3.0
+                ],
+                [
+                  10.0,
+                  3.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 45,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  2.375,
+                  7.375
+                ],
+                [
+                  2.0,
+                  7.75
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 46,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  2.0,
+                  7.75
+                ],
+                [
+                  2.375,
+                  8.125
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 47,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  2.375,
+                  8.125
+                ],
+                [
+                  2.75,
+                  8.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 48,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  3.125,
+                  8.125
+                ],
+                [
+                  2.75,
+                  8.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 49,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  2.75,
+                  8.5
+                ],
+                [
+                  2.375,
+                  8.875
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 50,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  2.75,
+                  8.5
+                ],
+                [
+                  3.125,
+                  8.875
+                ]
+              ]
+            ]
+          }
+        ],
+        "evolution": {
+          "blocks": [
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  0.0,
+                  3.0
+                ],
+                [
+                  1.0,
+                  3.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  8.0
+                ],
+                [
+                  7.0,
+                  8.0
+                ],
+                [
+                  7.0,
+                  10.0
+                ],
+                [
+                  5.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  5.0
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 74.5
+            },
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  2.0,
+                  7.0
+                ],
+                [
+                  5.0,
+                  10.0
+                ],
+                [
+                  2.0,
+                  10.0
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 4.5
+            },
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  0.0,
+                  5.0
+                ],
+                [
+                  2.0,
+                  7.0
+                ],
+                [
+                  0.0,
+                  7.0
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 2.0
+            }
+          ],
+          "step": 1,
+          "angle": 45.0,
+          "visible_cuts": [
+            {
+              "step": 1,
+              "angle": 45.0,
+              "segments": [
+                [
+                  [
+                    0.0,
+                    5.0
+                  ],
+                  [
+                    5.0,
+                    10.0
+                  ]
+                ]
+              ]
+            }
+          ],
+          "parent": [
+            [
+              0.0,
+              3.0
+            ],
+            [
+              1.0,
+              3.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              8.0,
+              0.0
+            ],
+            [
+              8.0,
+              2.0
+            ],
+            [
+              10.0,
+              2.0
+            ],
+            [
+              10.0,
+              8.0
+            ],
+            [
+              7.0,
+              8.0
+            ],
+            [
+              7.0,
+              10.0
+            ],
+            [
+              2.0,
+              10.0
+            ],
+            [
+              2.0,
+              7.0
+            ],
+            [
+              0.0,
+              7.0
+            ]
+          ],
+          "new_parts": [
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  0.0,
+                  3.0
+                ],
+                [
+                  1.0,
+                  3.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  0.0
+                ],
+                [
+                  8.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  8.0
+                ],
+                [
+                  7.0,
+                  8.0
+                ],
+                [
+                  7.0,
+                  10.0
+                ],
+                [
+                  5.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  5.0
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 74.5
+            },
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  2.0,
+                  7.0
+                ],
+                [
+                  5.0,
+                  10.0
+                ],
+                [
+                  2.0,
+                  10.0
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 4.5
+            },
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  0.0,
+                  5.0
+                ],
+                [
+                  2.0,
+                  7.0
+                ],
+                [
+                  0.0,
+                  7.0
+                ]
+              ],
+              "aspect_ratio": 1.0,
+              "area": 2.0
+            }
+          ],
+          "vertex": [
+            2.0,
+            7.0
+          ]
+        }
+      }
+    },
+    {
+      "shape": {
+        "id": "holdout-08",
+        "split": "holdout",
+        "name": null,
+        "seed": 20261130,
+        "complexity": "complex",
+        "vertex_count": 20,
+        "reflex_count": 8,
+        "area": 65.0,
+        "perimeter": 44.0,
+        "coordinates": [
+          [
+            0.0,
+            2.0
+          ],
+          [
+            3.0,
+            2.0
+          ],
+          [
+            3.0,
+            0.0
+          ],
+          [
+            5.0,
+            0.0
+          ],
+          [
+            5.0,
+            1.0
+          ],
+          [
+            6.0,
+            1.0
+          ],
+          [
+            6.0,
+            2.0
+          ],
+          [
+            10.0,
+            2.0
+          ],
+          [
+            10.0,
+            4.0
+          ],
+          [
+            9.0,
+            4.0
+          ],
+          [
+            9.0,
+            6.0
+          ],
+          [
+            7.0,
+            6.0
+          ],
+          [
+            7.0,
+            9.0
+          ],
+          [
+            5.0,
+            9.0
+          ],
+          [
+            5.0,
+            10.0
+          ],
+          [
+            0.0,
+            10.0
+          ],
+          [
+            0.0,
+            8.0
+          ],
+          [
+            2.0,
+            8.0
+          ],
+          [
+            2.0,
+            6.0
+          ],
+          [
+            0.0,
+            6.0
+          ]
+        ],
+        "geometry_signature": "823a81cbfd57052caf33ce41c7b7b17a931d07463827a0ac17e0d86821e55df4",
+        "family_id": "holdout-08",
+        "rotation_degrees": 0
+      },
+      "seed": 42,
+      "label": "复杂多边形",
+      "Baseline": {
+        "metrics": {
+          "split": "holdout",
+          "family_id": "holdout-08",
+          "rotation_degrees": 0,
+          "shape_id": "holdout-08",
+          "complexity": "complex",
+          "method": "SAC",
+          "random_seed": 42,
+          "total_reward": 30.331117951197413,
+          "number_of_blocks": 8,
+          "number_of_quadrilateral_blocks": 8,
+          "number_of_failed_blocks": 0,
+          "number_of_remaining_blocks": 0,
+          "quad_ratio": 1.0,
+          "success": 1,
+          "total_steps": 6,
+          "invalid_actions": 0,
+          "invalid_action_rate": 0.0,
+          "fallback_count": 0,
+          "average_aspect_ratio": 4.375,
+          "maximum_aspect_ratio": 8.0,
+          "area_conservation_error": 0.0,
+          "overlap_area_ratio": 0.0,
+          "partition_valid": 1,
+          "inference_time_seconds": 0.24314950002008118,
+          "termination_reason": "completed",
+          "executed_invalid_actions": 0,
+          "valid_diagonal_events": 0,
+          "valid_policy_diagonal_events": 0,
+          "valid_rule_diagonal_events": 0,
+          "policy_diagonal_proposals": 0,
+          "valid_policy_diagonal_runs": 0,
+          "valid_rule_diagonal_runs": 0,
+          "valid_diagonal_runs": 0,
+          "success_with_diagonal": 0,
+          "success_with_policy_diagonal": 0,
+          "fallback_used": 0,
+          "arm": "Baseline",
+          "coverage_pass": 1,
+          "overlap_pass": 1,
+          "valid_cuts": 6
+        },
+        "final_blocks": [
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                0.0,
+                2.0
+              ],
+              [
+                2.0,
+                2.0
+              ],
+              [
+                2.0,
+                6.0
+              ],
+              [
+                0.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 8.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                2.0,
+                2.0
+              ],
+              [
+                3.0,
+                2.0
+              ],
+              [
+                3.0,
+                10.0
+              ],
+              [
+                2.0,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 8.0,
+            "area": 8.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                0.0,
+                8.0
+              ],
+              [
+                2.0,
+                8.0
+              ],
+              [
+                2.0,
+                10.0
+              ],
+              [
+                0.0,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 4.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                6.0,
+                2.0
+              ],
+              [
+                7.0,
+                2.0
+              ],
+              [
+                7.0,
+                9.0
+              ],
+              [
+                6.0,
+                9.0
+              ]
+            ],
+            "aspect_ratio": 7.0,
+            "area": 7.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                7.0,
+                2.0
+              ],
+              [
+                9.0,
+                2.0
+              ],
+              [
+                9.0,
+                6.0
+              ],
+              [
+                7.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 8.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                9.0,
+                2.0
+              ],
+              [
+                10.0,
+                2.0
+              ],
+              [
+                10.0,
+                4.0
+              ],
+              [
+                9.0,
+                4.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 2.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                3.0,
+                0.0
+              ],
+              [
+                5.0,
+                0.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                3.0,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 5.0,
+            "area": 20.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                5.0,
+                1.0
+              ],
+              [
+                6.0,
+                1.0
+              ],
+              [
+                6.0,
+                9.0
+              ],
+              [
+                5.0,
+                9.0
+              ]
+            ],
+            "aspect_ratio": 8.0,
+            "area": 8.0
+          }
+        ],
+        "source": {
+          "path": "experiments/preliminary_validation/results/heldout/Baseline/seed_42/history/holdout-08.json",
+          "sha256": "756bffbbef8daab94289fd0231d90307083a71a0ec1e16ec18ffea77aaa885e6"
+        },
+        "provenance": {
+          "path": "experiments/preliminary_validation/results/heldout/Baseline/seed_42/provenance.json",
+          "sha256": "cd55beba571feecb0cc9c977031675d3534660f294910c4ce2aae47db3143e5d"
+        },
+        "cuts": [
+          {
+            "step": 1,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  3.0,
+                  2.0
+                ],
+                [
+                  3.0,
+                  10.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 2,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  2.0,
+                  2.0
+                ],
+                [
+                  2.0,
+                  6.0
+                ]
+              ],
+              [
+                [
+                  2.0,
+                  8.0
+                ],
+                [
+                  2.0,
+                  10.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 3,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  7.0,
+                  2.0
+                ],
+                [
+                  7.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 4,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  6.0,
+                  2.0
+                ],
+                [
+                  6.0,
+                  9.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 5,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  9.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  4.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 6,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  5.0,
+                  1.0
+                ],
+                [
+                  5.0,
+                  9.0
+                ]
+              ]
+            ]
+          }
+        ],
+        "evolution": {
+          "blocks": [
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  0.0,
+                  2.0
+                ],
+                [
+                  3.0,
+                  2.0
+                ],
+                [
+                  3.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  8.0
+                ],
+                [
+                  2.0,
+                  8.0
+                ],
+                [
+                  2.0,
+                  6.0
+                ],
+                [
+                  0.0,
+                  6.0
+                ]
+              ],
+              "aspect_ratio": 2.6666666666666665,
+              "area": 20.0
+            },
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  3.0,
+                  0.0
+                ],
+                [
+                  5.0,
+                  0.0
+                ],
+                [
+                  5.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  4.0
+                ],
+                [
+                  9.0,
+                  4.0
+                ],
+                [
+                  9.0,
+                  6.0
+                ],
+                [
+                  7.0,
+                  6.0
+                ],
+                [
+                  7.0,
+                  9.0
+                ],
+                [
+                  5.0,
+                  9.0
+                ],
+                [
+                  5.0,
+                  10.0
+                ],
+                [
+                  3.0,
+                  10.0
+                ]
+              ],
+              "aspect_ratio": 1.4285714285714286,
+              "area": 45.0
+            }
+          ],
+          "step": 1,
+          "angle": 90.0,
+          "visible_cuts": [
+            {
+              "step": 1,
+              "angle": 90.0,
+              "segments": [
+                [
+                  [
+                    3.0,
+                    2.0
+                  ],
+                  [
+                    3.0,
+                    10.0
+                  ]
+                ]
+              ]
+            }
+          ],
+          "parent": [
+            [
+              0.0,
+              2.0
+            ],
+            [
+              3.0,
+              2.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              5.0,
+              0.0
+            ],
+            [
+              5.0,
+              1.0
+            ],
+            [
+              6.0,
+              1.0
+            ],
+            [
+              6.0,
+              2.0
+            ],
+            [
+              10.0,
+              2.0
+            ],
+            [
+              10.0,
+              4.0
+            ],
+            [
+              9.0,
+              4.0
+            ],
+            [
+              9.0,
+              6.0
+            ],
+            [
+              7.0,
+              6.0
+            ],
+            [
+              7.0,
+              9.0
+            ],
+            [
+              5.0,
+              9.0
+            ],
+            [
+              5.0,
+              10.0
+            ],
+            [
+              0.0,
+              10.0
+            ],
+            [
+              0.0,
+              8.0
+            ],
+            [
+              2.0,
+              8.0
+            ],
+            [
+              2.0,
+              6.0
+            ],
+            [
+              0.0,
+              6.0
+            ]
+          ],
+          "new_parts": [
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  0.0,
+                  2.0
+                ],
+                [
+                  3.0,
+                  2.0
+                ],
+                [
+                  3.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  8.0
+                ],
+                [
+                  2.0,
+                  8.0
+                ],
+                [
+                  2.0,
+                  6.0
+                ],
+                [
+                  0.0,
+                  6.0
+                ]
+              ],
+              "aspect_ratio": 2.6666666666666665,
+              "area": 20.0
+            },
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  3.0,
+                  0.0
+                ],
+                [
+                  5.0,
+                  0.0
+                ],
+                [
+                  5.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  4.0
+                ],
+                [
+                  9.0,
+                  4.0
+                ],
+                [
+                  9.0,
+                  6.0
+                ],
+                [
+                  7.0,
+                  6.0
+                ],
+                [
+                  7.0,
+                  9.0
+                ],
+                [
+                  5.0,
+                  9.0
+                ],
+                [
+                  5.0,
+                  10.0
+                ],
+                [
+                  3.0,
+                  10.0
+                ]
+              ],
+              "aspect_ratio": 1.4285714285714286,
+              "area": 45.0
+            }
+          ],
+          "vertex": [
+            3.0,
+            2.0
+          ]
+        }
+      },
+      "Ours": {
+        "metrics": {
+          "split": "holdout",
+          "family_id": "holdout-08",
+          "rotation_degrees": 0,
+          "shape_id": "holdout-08",
+          "complexity": "complex",
+          "method": "SAC",
+          "random_seed": 42,
+          "total_reward": 94.93101491162213,
+          "number_of_blocks": 52,
+          "number_of_quadrilateral_blocks": 11,
+          "number_of_failed_blocks": 0,
+          "number_of_remaining_blocks": 41,
+          "quad_ratio": 0.21153846153846154,
+          "success": 0,
+          "total_steps": 50,
+          "invalid_actions": 0,
+          "invalid_action_rate": 0.0,
+          "fallback_count": 0,
+          "average_aspect_ratio": 1.983974358974359,
+          "maximum_aspect_ratio": 4.0,
+          "area_conservation_error": 0.0,
+          "overlap_area_ratio": 0.0,
+          "partition_valid": 1,
+          "inference_time_seconds": 3.660073500010185,
+          "termination_reason": "max_steps_reached",
+          "executed_invalid_actions": 0,
+          "valid_diagonal_events": 30,
+          "valid_policy_diagonal_events": 30,
+          "valid_rule_diagonal_events": 0,
+          "policy_diagonal_proposals": 30,
+          "valid_policy_diagonal_runs": 1,
+          "valid_rule_diagonal_runs": 0,
+          "valid_diagonal_runs": 1,
+          "success_with_diagonal": 0,
+          "success_with_policy_diagonal": 0,
+          "fallback_used": 0,
+          "arm": "Ours",
+          "coverage_pass": 1,
+          "overlap_pass": 1,
+          "valid_cuts": 50
+        },
+        "final_blocks": [
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                7.0,
+                2.0
+              ],
+              [
+                10.0,
+                2.0
+              ],
+              [
+                10.0,
+                4.0
+              ],
+              [
+                9.0,
+                4.0
+              ]
+            ],
+            "aspect_ratio": 1.5,
+            "area": 4.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                2.0,
+                6.0
+              ],
+              [
+                7.0,
+                6.0
+              ],
+              [
+                7.0,
+                9.0
+              ],
+              [
+                5.0,
+                9.0
+              ]
+            ],
+            "aspect_ratio": 1.6666666666666667,
+            "area": 10.5
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                0.0,
+                8.0
+              ],
+              [
+                2.0,
+                8.0
+              ],
+              [
+                4.0,
+                10.0
+              ],
+              [
+                0.0,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 6.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                2.0,
+                6.0
+              ],
+              [
+                5.0,
+                9.0
+              ],
+              [
+                3.0,
+                9.0
+              ],
+              [
+                2.0,
+                8.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 4.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                3.0,
+                9.0
+              ],
+              [
+                5.0,
+                9.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                4.0,
+                10.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 1.5
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                3.0,
+                0.0
+              ],
+              [
+                5.0,
+                0.0
+              ],
+              [
+                5.0,
+                4.0
+              ],
+              [
+                3.0,
+                2.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 6.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                5.0,
+                1.0
+              ],
+              [
+                6.0,
+                1.0
+              ],
+              [
+                6.0,
+                5.0
+              ],
+              [
+                5.0,
+                4.0
+              ]
+            ],
+            "aspect_ratio": 4.0,
+            "area": 3.5
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                6.0,
+                2.0
+              ],
+              [
+                7.0,
+                2.0
+              ],
+              [
+                7.0,
+                6.0
+              ],
+              [
+                6.0,
+                5.0
+              ]
+            ],
+            "aspect_ratio": 4.0,
+            "area": 3.5
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                7.0,
+                2.0
+              ],
+              [
+                9.0,
+                4.0
+              ],
+              [
+                9.0,
+                6.0
+              ],
+              [
+                7.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 6.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                0.0,
+                2.0
+              ],
+              [
+                3.0,
+                2.0
+              ],
+              [
+                3.0,
+                4.0
+              ],
+              [
+                0.0,
+                4.0
+              ]
+            ],
+            "aspect_ratio": 1.5,
+            "area": 6.0
+          },
+          {
+            "status": "quadrilateral",
+            "coordinates": [
+              [
+                0.0,
+                4.0
+              ],
+              [
+                3.0,
+                4.0
+              ],
+              [
+                3.0,
+                6.0
+              ],
+              [
+                2.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 1.5,
+            "area": 4.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                3.0,
+                4.0
+              ],
+              [
+                4.0,
+                3.0
+              ],
+              [
+                5.0,
+                4.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 1.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                3.0,
+                4.0
+              ],
+              [
+                5.0,
+                4.0
+              ],
+              [
+                4.0,
+                5.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 1.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                3.0,
+                4.0
+              ],
+              [
+                4.0,
+                5.0
+              ],
+              [
+                3.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 1.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                3.0,
+                6.0
+              ],
+              [
+                4.0,
+                5.0
+              ],
+              [
+                5.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 1.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                4.0,
+                5.0
+              ],
+              [
+                5.0,
+                4.0
+              ],
+              [
+                5.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 1.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                5.0,
+                4.0
+              ],
+              [
+                6.0,
+                5.0
+              ],
+              [
+                5.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 1.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                5.0,
+                6.0
+              ],
+              [
+                6.0,
+                5.0
+              ],
+              [
+                7.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 1.0
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                4.0
+              ],
+              [
+                0.25,
+                4.25
+              ],
+              [
+                0.0,
+                4.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                4.5
+              ],
+              [
+                0.25,
+                4.25
+              ],
+              [
+                0.5,
+                4.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                4.5
+              ],
+              [
+                0.5,
+                4.5
+              ],
+              [
+                0.25,
+                4.75
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                4.5
+              ],
+              [
+                0.25,
+                4.75
+              ],
+              [
+                0.0,
+                5.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                0.25,
+                4.75
+              ],
+              [
+                0.5,
+                5.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.25,
+                4.75
+              ],
+              [
+                0.5,
+                4.5
+              ],
+              [
+                0.5,
+                5.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                4.5
+              ],
+              [
+                0.75,
+                4.75
+              ],
+              [
+                0.5,
+                5.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                5.0
+              ],
+              [
+                0.75,
+                4.75
+              ],
+              [
+                1.0,
+                5.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                0.5,
+                5.0
+              ],
+              [
+                0.25,
+                5.25
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.25,
+                5.25
+              ],
+              [
+                0.5,
+                5.0
+              ],
+              [
+                0.5,
+                5.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                5.0
+              ],
+              [
+                1.0,
+                5.0
+              ],
+              [
+                0.75,
+                5.25
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                5.0
+              ],
+              [
+                0.75,
+                5.25
+              ],
+              [
+                0.5,
+                5.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                0.25,
+                5.25
+              ],
+              [
+                0.0,
+                5.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                5.5
+              ],
+              [
+                0.25,
+                5.25
+              ],
+              [
+                0.5,
+                5.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                5.5
+              ],
+              [
+                0.5,
+                5.5
+              ],
+              [
+                0.25,
+                5.75
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                5.5
+              ],
+              [
+                0.25,
+                5.75
+              ],
+              [
+                0.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.0,
+                6.0
+              ],
+              [
+                0.25,
+                5.75
+              ],
+              [
+                0.5,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.25,
+                5.75
+              ],
+              [
+                0.5,
+                5.5
+              ],
+              [
+                0.5,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                5.5
+              ],
+              [
+                0.75,
+                5.75
+              ],
+              [
+                0.5,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                6.0
+              ],
+              [
+                0.75,
+                5.75
+              ],
+              [
+                1.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                5.5
+              ],
+              [
+                0.75,
+                5.25
+              ],
+              [
+                1.0,
+                5.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.75,
+                5.25
+              ],
+              [
+                1.0,
+                5.0
+              ],
+              [
+                1.0,
+                5.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.5,
+                5.5
+              ],
+              [
+                1.0,
+                5.5
+              ],
+              [
+                0.75,
+                5.75
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                0.75,
+                5.75
+              ],
+              [
+                1.0,
+                5.5
+              ],
+              [
+                1.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.0,
+                5.0
+              ],
+              [
+                1.25,
+                5.25
+              ],
+              [
+                1.0,
+                5.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.0,
+                5.5
+              ],
+              [
+                1.25,
+                5.25
+              ],
+              [
+                1.5,
+                5.5
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.0,
+                5.5
+              ],
+              [
+                1.5,
+                5.5
+              ],
+              [
+                1.25,
+                5.75
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.0,
+                5.5
+              ],
+              [
+                1.25,
+                5.75
+              ],
+              [
+                1.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.0,
+                6.0
+              ],
+              [
+                1.25,
+                5.75
+              ],
+              [
+                1.5,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.25,
+                5.75
+              ],
+              [
+                1.5,
+                5.5
+              ],
+              [
+                1.5,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.5,
+                5.5
+              ],
+              [
+                1.75,
+                5.75
+              ],
+              [
+                1.5,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                1.5,
+                6.0
+              ],
+              [
+                1.75,
+                5.75
+              ],
+              [
+                2.0,
+                6.0
+              ]
+            ],
+            "aspect_ratio": 2.0,
+            "area": 0.0625
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                3.0,
+                2.0
+              ],
+              [
+                4.0,
+                3.0
+              ],
+              [
+                3.0,
+                3.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.5
+          },
+          {
+            "status": "remaining",
+            "coordinates": [
+              [
+                3.0,
+                3.0
+              ],
+              [
+                4.0,
+                3.0
+              ],
+              [
+                3.0,
+                4.0
+              ]
+            ],
+            "aspect_ratio": 1.0,
+            "area": 0.5
+          }
+        ],
+        "source": {
+          "path": "experiments/preliminary_validation/results/heldout/Ours/seed_42/history/holdout-08.json",
+          "sha256": "1db408d2084109edad64d22641489323af777ebc7ef2b5ed401fc11dad9efe61"
+        },
+        "provenance": {
+          "path": "experiments/preliminary_validation/results/heldout/Ours/seed_42/provenance.json",
+          "sha256": "391b2949fabdfe4cca13eacbba1ac45bb6e85acda1683b07151b05f0e19a78ef"
+        },
+        "cuts": [
+          {
+            "step": 1,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  3.0,
+                  2.0
+                ],
+                [
+                  7.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 2,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  4.0
+                ],
+                [
+                  5.0,
+                  9.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 3,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  7.0,
+                  2.0
+                ],
+                [
+                  9.0,
+                  4.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 4,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  2.0,
+                  6.0
+                ],
+                [
+                  7.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 5,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  2.0,
+                  8.0
+                ],
+                [
+                  4.0,
+                  10.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 6,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  5.0
+                ],
+                [
+                  0.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 7,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  6.0,
+                  2.0
+                ],
+                [
+                  6.0,
+                  5.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 8,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  3.0,
+                  2.0
+                ],
+                [
+                  3.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 9,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  3.0,
+                  9.0
+                ],
+                [
+                  5.0,
+                  9.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 10,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  5.0
+                ],
+                [
+                  1.0,
+                  5.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 11,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  5.0
+                ],
+                [
+                  1.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 12,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  5.0,
+                  1.0
+                ],
+                [
+                  5.0,
+                  4.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 13,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  7.0,
+                  2.0
+                ],
+                [
+                  7.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 14,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  4.0
+                ],
+                [
+                  3.0,
+                  4.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 15,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  5.0,
+                  4.0
+                ],
+                [
+                  3.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 16,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  4.5
+                ],
+                [
+                  0.0,
+                  5.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 17,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  5.0
+                ],
+                [
+                  0.5,
+                  5.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 18,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  5.5
+                ],
+                [
+                  1.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 19,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  1.5,
+                  5.5
+                ],
+                [
+                  1.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 20,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  3.0,
+                  4.0
+                ],
+                [
+                  5.0,
+                  4.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 21,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  5.0,
+                  4.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 22,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  4.5
+                ],
+                [
+                  0.5,
+                  4.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 23,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  4.5
+                ],
+                [
+                  0.5,
+                  5.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 24,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  5.0
+                ],
+                [
+                  0.5,
+                  5.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 25,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  5.5
+                ],
+                [
+                  0.5,
+                  5.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 26,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  5.5
+                ],
+                [
+                  0.5,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 27,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  5.5
+                ],
+                [
+                  1.0,
+                  5.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 28,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  5.5
+                ],
+                [
+                  1.5,
+                  5.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 29,
+            "angle": 90.0,
+            "segments": [
+              [
+                [
+                  1.5,
+                  5.5
+                ],
+                [
+                  1.5,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 30,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  4.0,
+                  3.0
+                ],
+                [
+                  3.0,
+                  4.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 31,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  3.0,
+                  4.0
+                ],
+                [
+                  4.0,
+                  5.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 32,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  4.0,
+                  5.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 33,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  6.0,
+                  5.0
+                ],
+                [
+                  5.0,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 34,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  0.25,
+                  4.25
+                ],
+                [
+                  0.0,
+                  4.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 35,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  4.5
+                ],
+                [
+                  0.25,
+                  4.75
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 36,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.25,
+                  4.75
+                ],
+                [
+                  0.5,
+                  5.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 37,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  0.75,
+                  4.75
+                ],
+                [
+                  0.5,
+                  5.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 38,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  5.0
+                ],
+                [
+                  0.25,
+                  5.25
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 39,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.5,
+                  5.0
+                ],
+                [
+                  0.75,
+                  5.25
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 40,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  0.25,
+                  5.25
+                ],
+                [
+                  0.0,
+                  5.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 41,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.0,
+                  5.5
+                ],
+                [
+                  0.25,
+                  5.75
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 42,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.25,
+                  5.75
+                ],
+                [
+                  0.5,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 43,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  0.75,
+                  5.75
+                ],
+                [
+                  0.5,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 44,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  0.75,
+                  5.25
+                ],
+                [
+                  1.0,
+                  5.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 45,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  5.5
+                ],
+                [
+                  0.75,
+                  5.75
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 46,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  1.25,
+                  5.25
+                ],
+                [
+                  1.0,
+                  5.5
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 47,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  1.0,
+                  5.5
+                ],
+                [
+                  1.25,
+                  5.75
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 48,
+            "angle": 45.0,
+            "segments": [
+              [
+                [
+                  1.25,
+                  5.75
+                ],
+                [
+                  1.5,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 49,
+            "angle": 135.0,
+            "segments": [
+              [
+                [
+                  1.75,
+                  5.75
+                ],
+                [
+                  1.5,
+                  6.0
+                ]
+              ]
+            ]
+          },
+          {
+            "step": 50,
+            "angle": 0.0,
+            "segments": [
+              [
+                [
+                  3.0,
+                  3.0
+                ],
+                [
+                  4.0,
+                  3.0
+                ]
+              ]
+            ]
+          }
+        ],
+        "evolution": {
+          "blocks": [
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  0.0,
+                  2.0
+                ],
+                [
+                  3.0,
+                  2.0
+                ],
+                [
+                  7.0,
+                  6.0
+                ],
+                [
+                  7.0,
+                  9.0
+                ],
+                [
+                  5.0,
+                  9.0
+                ],
+                [
+                  5.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  8.0
+                ],
+                [
+                  2.0,
+                  8.0
+                ],
+                [
+                  2.0,
+                  6.0
+                ],
+                [
+                  0.0,
+                  6.0
+                ]
+              ],
+              "aspect_ratio": 1.1428571428571428,
+              "area": 42.0
+            },
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  3.0,
+                  0.0
+                ],
+                [
+                  5.0,
+                  0.0
+                ],
+                [
+                  5.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  4.0
+                ],
+                [
+                  9.0,
+                  4.0
+                ],
+                [
+                  9.0,
+                  6.0
+                ],
+                [
+                  7.0,
+                  6.0
+                ],
+                [
+                  3.0,
+                  2.0
+                ]
+              ],
+              "aspect_ratio": 1.1666666666666667,
+              "area": 23.0
+            }
+          ],
+          "step": 1,
+          "angle": 45.0,
+          "visible_cuts": [
+            {
+              "step": 1,
+              "angle": 45.0,
+              "segments": [
+                [
+                  [
+                    3.0,
+                    2.0
+                  ],
+                  [
+                    7.0,
+                    6.0
+                  ]
+                ]
+              ]
+            }
+          ],
+          "parent": [
+            [
+              0.0,
+              2.0
+            ],
+            [
+              3.0,
+              2.0
+            ],
+            [
+              3.0,
+              0.0
+            ],
+            [
+              5.0,
+              0.0
+            ],
+            [
+              5.0,
+              1.0
+            ],
+            [
+              6.0,
+              1.0
+            ],
+            [
+              6.0,
+              2.0
+            ],
+            [
+              10.0,
+              2.0
+            ],
+            [
+              10.0,
+              4.0
+            ],
+            [
+              9.0,
+              4.0
+            ],
+            [
+              9.0,
+              6.0
+            ],
+            [
+              7.0,
+              6.0
+            ],
+            [
+              7.0,
+              9.0
+            ],
+            [
+              5.0,
+              9.0
+            ],
+            [
+              5.0,
+              10.0
+            ],
+            [
+              0.0,
+              10.0
+            ],
+            [
+              0.0,
+              8.0
+            ],
+            [
+              2.0,
+              8.0
+            ],
+            [
+              2.0,
+              6.0
+            ],
+            [
+              0.0,
+              6.0
+            ]
+          ],
+          "new_parts": [
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  0.0,
+                  2.0
+                ],
+                [
+                  3.0,
+                  2.0
+                ],
+                [
+                  7.0,
+                  6.0
+                ],
+                [
+                  7.0,
+                  9.0
+                ],
+                [
+                  5.0,
+                  9.0
+                ],
+                [
+                  5.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  8.0
+                ],
+                [
+                  2.0,
+                  8.0
+                ],
+                [
+                  2.0,
+                  6.0
+                ],
+                [
+                  0.0,
+                  6.0
+                ]
+              ],
+              "aspect_ratio": 1.1428571428571428,
+              "area": 42.0
+            },
+            {
+              "status": "intermediate",
+              "coordinates": [
+                [
+                  3.0,
+                  0.0
+                ],
+                [
+                  5.0,
+                  0.0
+                ],
+                [
+                  5.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  4.0
+                ],
+                [
+                  9.0,
+                  4.0
+                ],
+                [
+                  9.0,
+                  6.0
+                ],
+                [
+                  7.0,
+                  6.0
+                ],
+                [
+                  3.0,
+                  2.0
+                ]
+              ],
+              "aspect_ratio": 1.1666666666666667,
+              "area": 23.0
+            }
+          ],
+          "vertex": [
+            7.0,
+            6.0
+          ]
+        }
+      }
+    }
+  ]
+}

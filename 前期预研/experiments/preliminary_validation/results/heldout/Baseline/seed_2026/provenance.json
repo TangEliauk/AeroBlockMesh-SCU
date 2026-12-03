@@ -1,0 +1,46 @@
+{
+  "arm": "Baseline",
+  "seed": 2026,
+  "checkpoint_episode": 2000,
+  "checkpoint": "experiments/preliminary_validation/checkpoints/Baseline/seed_2026/episode_2000.pt",
+  "checkpoint_sha256": "2e35ecd70638ac86c2e2faa1ea9b296d983704957656f5216b7a5c7cf5924e5d",
+  "training_log": "experiments/preliminary_validation/logs/Baseline/seed_2026/training.csv",
+  "training_log_sha256": "bf4909a0ef85fc5b6bd5bd0dac3fbc21f46d8f10673b60db92c658d0b806b91c",
+  "training_config_sha256": "e8cd2e1688f941110aae4054fa1f2b7883f75f2122c5355a46c043472db3f0b8",
+  "training_source_sha256": {
+    "cut_demo.py": "b608a7ebc9fd1e033fc817da671c21b27aeaadec20b9827610fadcdfd58e2f2a",
+    "data_generator.py": "071e0f16acdfe8f07c0e9c029fba3d67c715b74bafab367892a323dff3e7f4e7",
+    "environment.py": "24febdc5d3d64ad943eaab17780cb3a7872aa2541b98a255236c86ab20511221",
+    "evaluate.py": "4dff26c6d134a833833af500937311ce2e652b8111cd336b371adad02ce0b250",
+    "geometry.py": "734a0abc380f6add7477ab3b1a41125d30c3424bdeb68cc082bf5c9c893ee6ea",
+    "models.py": "93a33d3d71cc45d073b1ba529decf76816b25567394d418da7c97ca58f9ceeaa",
+    "protocol.py": "9b67b8e6d64abd0b664be6764331f594d180f9f49dc87dcb918c67b4202c7e05",
+    "sac_agent.py": "86ba3686bc1b2519a6d195435b589283135703d87850c2db3c9d23f51de01aad",
+    "test_oblique.py": "e1ca1cf2956b8dc7d670a31b4812434801fa613d2f192919079f8d10bd26f7bb",
+    "train.py": "c7f16bf71851c59e9d3b1918b41c780608b806efc15fd790cdaac534f371dcbc"
+  },
+  "train_sha256": "c34710bd6a8316b3bec55ad1551662e7ba49bbe3283624d8946e1b62c5df0dba",
+  "validation_sha256": "b57e46d5caecbb7053d8b93c72272c974142fcab6ea47b84982a1862a09c8984",
+  "holdout": "DiPrete2023_Oblique/datasets/holdout/shapes.json",
+  "holdout_sha256": "d188608c8ea3564712688dc3661cc20b41f0f2a563851f0f08d913dccf53ed9c",
+  "action_angles": [
+    0.0,
+    90.0
+  ],
+  "manual_rule_fallback": false,
+  "relative_geometry_tolerance": 1e-08,
+  "max_steps": 50,
+  "max_consecutive_failures": 3,
+  "device": "cuda",
+  "python": "3.12.16",
+  "cuda_device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "library_versions": {
+    "torch": "2.7.1+cu128",
+    "torch-geometric": "2.7.0",
+    "torch-spline-conv": "1.2.2+pt27cu128",
+    "numpy": "2.2.6",
+    "shapely": "2.1.2",
+    "triangle": "20250106"
+  },
+  "records": 60
+}
