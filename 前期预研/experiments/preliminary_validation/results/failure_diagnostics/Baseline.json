@@ -1,0 +1,100 @@
+{
+  "arm": "Baseline",
+  "angles": [
+    0,
+    90
+  ],
+  "checkpoint_episode": 2000,
+  "checkpoint_sha256": {
+    "42": "ae9223c3f14b6caad7ae68b088f5804f3367cba610d86a691f155099573b1464",
+    "123": "b0044cc38902ab18233977165575735b4e2726813e866d17c252489160db4ae7",
+    "2026": "2e35ecd70638ac86c2e2faa1ea9b296d983704957656f5216b7a5c7cf5924e5d"
+  },
+  "manual_rule_fallback": false,
+  "max_steps": 50,
+  "overall": {
+    "all_runs": 180,
+    "failures": 78,
+    "failure_termination_reasons": {
+      "max_steps_reached": 15,
+      "failed": 63
+    },
+    "failure_runs_with_invalid_steps": 78,
+    "failure_runs_with_no_valid_cut": 0,
+    "failure_runs_with_no_valid_unfinished_candidate": 72,
+    "failure_runs_with_invalid_partition": 0,
+    "count_diagnostics": {
+      "unfinished_blocks": 514,
+      "unfinished_with_valid_candidate": 6,
+      "unfinished_with_immediate_quad_candidate": 6,
+      "unfinished_with_cut_exception": 0,
+      "unfinished_gaining_candidate_with_wider_angles": 508,
+      "invalid_steps": 1605,
+      "invalid_steps_with_valid_alternative": 19,
+      "invalid_steps_with_cut_exception": 0,
+      "valid_steps": 829,
+      "valid_steps_emitting_no_quad": 491,
+      "candidate_exception_evaluations": 0
+    },
+    "mean_reward_among_successful": 19.32663606053902,
+    "mean_reward_among_failures": -172.645412381051,
+    "minimum_unfinished_area_fraction": 0.0030864197530864196
+  },
+  "by_rotation": {
+    "0": {
+      "all_runs": 90,
+      "failures": 1,
+      "failure_termination_reasons": {
+        "failed": 1
+      },
+      "failure_runs_with_invalid_steps": 1,
+      "failure_runs_with_no_valid_cut": 0,
+      "failure_runs_with_no_valid_unfinished_candidate": 0,
+      "failure_runs_with_invalid_partition": 0,
+      "count_diagnostics": {
+        "unfinished_blocks": 1,
+        "unfinished_with_valid_candidate": 1,
+        "unfinished_with_immediate_quad_candidate": 1,
+        "unfinished_with_cut_exception": 0,
+        "unfinished_gaining_candidate_with_wider_angles": 0,
+        "invalid_steps": 3,
+        "invalid_steps_with_valid_alternative": 3,
+        "invalid_steps_with_cut_exception": 0,
+        "valid_steps": 1,
+        "valid_steps_emitting_no_quad": 0,
+        "candidate_exception_evaluations": 0
+      },
+      "mean_reward_among_successful": 19.675040282616937,
+      "mean_reward_among_failures": -24.193983270129696,
+      "minimum_unfinished_area_fraction": 0.42857142857142855
+    },
+    "45": {
+      "all_runs": 90,
+      "failures": 77,
+      "failure_termination_reasons": {
+        "max_steps_reached": 15,
+        "failed": 62
+      },
+      "failure_runs_with_invalid_steps": 77,
+      "failure_runs_with_no_valid_cut": 0,
+      "failure_runs_with_no_valid_unfinished_candidate": 72,
+      "failure_runs_with_invalid_partition": 0,
+      "count_diagnostics": {
+        "unfinished_blocks": 513,
+        "unfinished_with_valid_candidate": 5,
+        "unfinished_with_immediate_quad_candidate": 5,
+        "unfinished_with_cut_exception": 0,
+        "unfinished_gaining_candidate_with_wider_angles": 508,
+        "invalid_steps": 1602,
+        "invalid_steps_with_valid_alternative": 16,
+        "invalid_steps_with_cut_exception": 0,
+        "valid_steps": 828,
+        "valid_steps_emitting_no_quad": 491,
+        "candidate_exception_evaluations": 0
+      },
+      "mean_reward_among_successful": 16.941407155544024,
+      "mean_reward_among_failures": -174.57335301885516,
+      "minimum_unfinished_area_fraction": 0.0030864197530864196
+    }
+  }
+}
